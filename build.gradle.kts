@@ -40,7 +40,7 @@ dependencies {
     transitiveInclude(implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.9.0")!!)
 
     transitiveInclude(implementation("com.github.shynixn.mccoroutine:mccoroutine-fabric-api:2.20.0")!!)
-    transitiveInclude(implementation("com.github.shynixn.mccoroutine:mccoroutine-fabric-core:2.20.0")!!)
+    transitiveInclude(implementation("com.github.shynixn.mccoroutine:mccoroutine-fabric-core:2.23.0")!!)
 
     implementation("net.kyori:adventure-text-minimessage:4.17.0")
     modImplementation(include("net.kyori:adventure-platform-fabric:6.1.0")!!)
