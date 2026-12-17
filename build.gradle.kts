@@ -3,7 +3,7 @@ plugins {
     id("fabric-loom") version "1.8-SNAPSHOT"
     id("maven-publish")
     kotlin("jvm") version "2.0.21"
-    id("com.gradleup.shadow") version "9.0.0-beta2"
+    id("com.gradleup.shadow") version "9.6.1"
     kotlin("plugin.serialization") version "2.0.21"
 }
 
