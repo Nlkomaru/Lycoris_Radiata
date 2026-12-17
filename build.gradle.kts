@@ -42,7 +42,7 @@ dependencies {
     transitiveInclude(implementation("com.github.shynixn.mccoroutine:mccoroutine-fabric-api:2.20.0")!!)
     transitiveInclude(implementation("com.github.shynixn.mccoroutine:mccoroutine-fabric-core:2.20.0")!!)
 
-    implementation("net.kyori:adventure-text-minimessage:4.17.0")
+    implementation("net.kyori:adventure-text-minimessage:5.2.0")
     modImplementation(include("net.kyori:adventure-platform-fabric:6.1.0")!!)
 
     transitiveInclude.resolvedConfiguration.resolvedArtifacts.forEach {
