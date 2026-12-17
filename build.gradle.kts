@@ -25,7 +25,7 @@ val transitiveInclude: Configuration by configurations.creating {
 
 
 dependencies {
-    implementation("org.jetbrains.kotlin:kotlin-metadata-jvm:2.1.0")
+    implementation("org.jetbrains.kotlin:kotlin-metadata-jvm:2.5.0")
 
     minecraft("com.mojang:minecraft:${project.property("minecraft_version")}")
     mappings("net.fabricmc:yarn:${project.property("yarn_mappings")}")
